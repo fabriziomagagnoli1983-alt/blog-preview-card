@@ -1,0 +1,98 @@
+:root {
+    /*COLORI*/
+    --colore-sfondo-pagina: hsl(47, 88%, 63%);
+    --colore-sfondo-card: hsl(0, 0%, 100%);
+    --colore-testo-grigio-chiaro: hsl(0, 0%, 42%);
+    --colore-testo-grigio-scuro: hsl(0, 0%, 7%);
+
+    /*TIPOGRAFIA*/
+    --font-figtree: "Figtree", sans-serif;
+    --font-regular: 500;
+    --font-bold: 800;
+    --font-dimensione-paragrafo:16px;
+    
+    /*ANGOLI ARROTONDATI*/
+   --angolo-card: 20px;
+   --angolo-immagine: 10px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--colore-sfondo-pagina);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: var(--font-figtree);
+}
+
+h1 {
+    font-size: 21px;
+    font-weight: var(--font-bold);
+    padding: 20px 0;
+    color: var(--colore-testo-grigio-scuro);
+}
+
+h1:hover {
+    color: var(--colore-sfondo-pagina);
+    cursor: pointer;
+}
+
+p {
+    color: var(--colore-testo-grigio-chiaro);
+    font-size: var(--font-dimensione-paragrafo);
+    line-height: 24px;
+}
+
+.card {
+    max-width: 380px;
+    background-color: var(--colore-sfondo-card);
+    border: 1px solid hsl(0, 0%, 7%);
+    box-shadow: 7px 7px 0 0 var(--colore-testo-grigio-scuro);
+    border-radius: var(--angolo-card);
+    padding: 20px;
+}
+
+.hero-img {
+    width: 100%;
+    border-radius: var(--angolo-immagine);
+}
+
+.badge {
+    background-color: var(--colore-sfondo-pagina);
+    color: var(--colore-testo-grigio-scuro);
+    font-weight: var(--font-bold);
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin: 10px 0;
+}
+
+.data-pubblicazione {
+    color: var(--colore-testo-grigio-scuro);
+    font-size: 12px;
+}
+
+.autore {
+    color: var(--colore-testo-grigio-scuro);
+    font-weight: var(--font-bold);
+    font-size: 12px;
+}
+
+.autore-contenitore {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.autore-contenitore img {
+    width: 30px;
+    height: 30px;
+    object-fit: cover;
+}
